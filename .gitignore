@@ -1,0 +1,12 @@
+# Compiled application
+library
+library.exe
+
+# Optional local IDE files
+.vscode/
+.idea/
+
+# Local application data (generated automatically)
+books.txt
+members.txt
+loans.txt
