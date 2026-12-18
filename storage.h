@@ -1,15 +1,15 @@
 #ifndef STORAGE_H
 #define STORAGE_H
-
 #include <vector>
 #include "models.h"
+using namespace std;
 
-void loadBooks(std::vector<Book>& books);
-void loadMembers(std::vector<Member>& members);
-void loadLoans(std::vector<Loan>& loans);
+void loadBooks(vector<Book>& books);
+void loadMembers(vector<Member>& members);
+void loadLoans(vector<Loan>& loans);
 
-void saveBooks(const std::vector<Book>& books);
-void saveMembers(const std::vector<Member>& members);
-void saveLoans(const std::vector<Loan>& loans);
+void saveBooks(const vector<Book>& books);
+void saveMembers(const vector<Member>& members);
+void saveLoans(const vector<Loan>& loans);
 
 #endif
