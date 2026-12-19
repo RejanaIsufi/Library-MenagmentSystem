@@ -16,7 +16,7 @@ A simple console-based library application developed in C++.
 Run this command from the project root folder:
 
 ```bash
-g++ -std=c++11 main.cpp books.cpp members.cpp borrowing.cpp returning.cpp storage.cpp -o library
+g++ -std=c++11 main.cpp books.cpp members.cpp borrowing.cpp returning.cpp storage.cpp -o library.exe
 ```
 
 ## Run
