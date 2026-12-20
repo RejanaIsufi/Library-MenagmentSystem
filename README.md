@@ -23,13 +23,13 @@ g++ -std=c++11 main.cpp books.cpp members.cpp borrowing.cpp return.cpp storage.c
 On Windows:
 
 ```bash
-library.exe
+./library.exe
 ```
 
 On macOS/Linux:
 
 ```bash
-./library.exe
+library.exe
 ```
 
 ## Data files
